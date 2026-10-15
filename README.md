@@ -1,4 +1,7 @@
-[![bioRxiv](https://img.shields.io/badge/bioRxiv-2026.05.15.725427-b31b1b.svg)](https://www.biorxiv.org/content/10.64898/2026.05.15.725427v3)
+[![MICCAI 2026](https://img.shields.io/badge/MICCAI_2026-MedAGI_Workshop-0b3d91?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://papers.miccai.org/miccai-2026-sat/paper/MedAGI_025.pdf)
+[![bioRxiv](https://img.shields.io/badge/bioRxiv-Preprint-b31b1b?style=for-the-badge)](https://www.biorxiv.org/content/10.64898/2026.05.15.725427v4)
+
+> **Note:** This repository contains the analysis code for the MedAGI workshop paper at MICCAI 2026, *A Comparative Evaluation of Structural MRI Foundation Models for Age, Sex, and Body-Mass Index Predictions*, and is kept as a record of that study. For the maintained, continuously updated benchmark, see **[BrainFMBench](https://github.com/epics-lab/BrainFMBench)**.
 
 ## additional-evaluation-brainfm
 
